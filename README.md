@@ -1,4 +1,4 @@
-# SBProbMol3_1
+# SBProbMol3
 
 Structure-based drug design (SBDD) research pipeline for generating ligands conditioned on protein binding pockets.
 
